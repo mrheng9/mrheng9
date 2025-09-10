@@ -164,6 +164,17 @@ docker logs -f training-job
 docker exec -it training-job bash
 ```
 
+## Summary Table
+
+| Method | Pros | Cons | Best Use Case |
+|--------|------|------|---------------|
+| nohup | Simple, survives disconnection | Limited control | Fire-and-forget jobs |
+| tmux | Interactive, multiple windows | Requires learning | Development, debugging |
+| screen | Lightweight, simple | Basic features | Simple session management |
+| tee | Real-time output | No disconnection survival | Interactive monitoring |
+| systemd | Auto-restart, production-ready | Complex setup | Production environments |
+| Docker | Reproducible, isolated | Overhead, complexity | Deployment, scaling |
+
 ## Process Management Commands
 
 ### Monitoring Processes
@@ -281,13 +292,3 @@ lscpu           # CPU information
 nvidia-smi      # GPU status
 ```
 
-## Summary Table
-
-| Method | Pros | Cons | Best Use Case |
-|--------|------|------|---------------|
-| nohup | Simple, survives disconnection | Limited control | Fire-and-forget jobs |
-| tmux | Interactive, multiple windows | Requires learning | Development, debugging |
-| screen | Lightweight, simple | Basic features | Simple session management |
-| tee | Real-time output | No disconnection survival | Interactive monitoring |
-| systemd | Auto-restart, production-ready | Complex setup | Production environments |
-| Docker | Reproducible, isolated | Overhead, complexity | Deployment, scaling |
