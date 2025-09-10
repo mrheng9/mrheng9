@@ -233,12 +233,18 @@ logger = logging.getLogger(__name__)
 ## Resource Management
 
 ### GPU Management
+Learn how to monitor the GPU status before choose specific GPU
+```
+nvidia-smi (instantaneous monitoring)
+watch -n 1 nvidia-smi (dynamic monitoring)
+```
+ Set specific GPU and only valid for current terminal
 ```bash
-# Set specific GPU
-export CUDA_VISIBLE_DEVICES=0,1
+export CUDA_VISIBLE_DEVICES=0
 python3 train.py --args
-
-# Or in Python script
+```
+Or in Python script (recommended)
+```
 import os
 os.environ['CUDA_VISIBLE_DEVICES'] = '0,1'
 ```
